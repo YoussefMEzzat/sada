@@ -34,10 +34,6 @@ import matplotlib.pyplot as plt  # noqa: E402
 import pandas as pd  # noqa: E402
 
 import agent  # noqa: E402
-import hub  # noqa: E402
-
-hub.fetch_weights()      # only when SADA_WEIGHTS names a repository
-
 import cafe  # noqa: E402
 import english  # noqa: E402
 import i18n  # noqa: E402
@@ -47,13 +43,14 @@ import upload as up  # noqa: E402
 from i18n import ASPECT, POLARITY, Bi, bi, both, t, tr  # noqa: E402
 from language import has_arabic, sentences_to_analyse, sentences_without_arabic  # noqa: E402
 
+ONLINE = bool(os.environ.get("SADA_ONLINE"))      # the public demo (tools/modal_demo.py): a small machine without a GPU
 parser = argparse.ArgumentParser()
 parser.add_argument("--share", action="store_true", help="create a public gradio link (Kaggle/Colab)")
-parser.add_argument("--no-llm", action="store_true", default=bool(os.environ.get("SPACE_ID")),
-                    help="do not load the LLM: the agent tab shows saved runs only (default on a Hugging Face Space, which has no GPU)")
+parser.add_argument("--no-llm", action="store_true", default=ONLINE,
+                    help="do not load the LLM: the agent tab shows saved runs only (default in the online demo)")
 parser.add_argument("--port", type=int, default=7860)
-parser.add_argument("--max-upload-rows", type=int, default=100 if os.environ.get("SPACE_ID") else 0,
-                    help="most reviews analysed per uploaded file; 0 = no limit (default: 100 on a Hugging Face Space)")
+parser.add_argument("--max-upload-rows", type=int, default=50 if ONLINE else 0,
+                    help="most reviews analysed per uploaded file; 0 = no limit (default: 50 in the online demo)")
 args, _ = parser.parse_known_args()
 
 DB_PATH = rt.OUT_DIR / "absa.sqlite"
@@ -570,7 +567,7 @@ def localized(component, update=None, **keys):
 
 def upload_intro(lang):
     limit = t("upload_limit", lang, n=args.max_upload_rows) if args.max_upload_rows else ""
-    sample = f" {t('sample_file', lang)}" if os.environ.get("SPACE_ID") else ""
+    sample = f" {t('sample_file', lang)}" if ONLINE else ""
     return f"{t('upload_intro', lang)}{limit}{sample}\n\n{t('privacy', lang)}"
 
 
@@ -691,6 +688,14 @@ with gr.Blocks(title=i18n.APP_TITLE, css=CSS) as demo:
     language.input(switch_language, [language, inp, review_state, demo_data, hotel_state, agent_data, q, answer, agent_state, up_pick],
                    {c for c, _ in LOCALIZED} | {*REDRAWN}, show_progress="hidden")
     demo.unload(end_upload_session)
+
+
+def web_app():
+    """The page as an ASGI app, for the online demo."""
+    from fastapi import FastAPI
+    threading.Thread(target=ENGLISH_MODELS, daemon=True).start()      # ready before the first visitor clicks
+    return gr.mount_gradio_app(FastAPI(), demo.queue(), path="/", css=CSS, max_file_size=f"{up.MAX_FILE_MB}mb")
+
 
 if __name__ == "__main__":
     on_notebook_host = any(k in os.environ for k in ["KAGGLE_KERNEL_RUN_TYPE", "COLAB_RELEASE_TAG"])

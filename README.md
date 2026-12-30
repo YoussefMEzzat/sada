@@ -5,10 +5,12 @@ Sada reads customer reviews and shows a business **what people talk about, how t
 each sentence (service, food, price, rooms and more), the sentiment of each one, and the exact words. A team of AI agents then answers questions
 such as *"Why are customers unhappy, and what should I fix first?"* with numbers from the data and quotes from real reviews.
 
-Everything runs on one laptop: fine-tuned transformers and a local language model. The app sends no review to an outside AI service.
+Everything can run on one laptop: fine-tuned transformers and a local language model. The app sends no review to an outside AI service.
 
-> **Status:** a portfolio project that runs locally. There is no public demo yet. Client work is built separately, on the client's own data and
-> on models licensed for it.
+**[Try the live demo](https://youssefmezzat--sada-web.us-east.modal.run)**: analyze a review, open the dashboard or upload a file (first 50 reviews). It sleeps when nobody uses it, so the
+first page can take about a minute. It runs without a GPU, so the agent answers there are saved runs.
+
+> **Status:** a portfolio project. Client work is built separately, on the client's own data and on models licensed for it.
 
 ![Dashboard: aspects, sentiment and priorities of one restaurant](docs/screenshots/app_dashboard.jpg)
 
