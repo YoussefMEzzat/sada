@@ -1,0 +1,580 @@
+{
+ "R01": {
+  "question": "What percentage of customer opinions about the service at Willow are negative?",
+  "kind": "pct",
+  "success": true,
+  "language": "en",
+  "status": "answered",
+  "tools": [
+   "aspect_summary",
+   "top_complaints"
+  ],
+  "verifier_passed": true,
+  "cited": 4,
+  "valid": 4,
+  "quotes": 4,
+  "exact_quotes": 4,
+  "drafts": 1,
+  "seconds": 29.4
+ },
+ "R02": {
+  "question": "What share of the opinions about the atmosphere at Hazel are positive?",
+  "kind": "pct",
+  "success": true,
+  "language": "en",
+  "status": "answered",
+  "tools": [
+   "aspect_summary",
+   "search_reviews"
+  ],
+  "verifier_passed": true,
+  "cited": 5,
+  "valid": 5,
+  "quotes": 5,
+  "exact_quotes": 5,
+  "drafts": 1,
+  "seconds": 25.3
+ },
+ "R03": {
+  "question": "How many customer opinions mention the food at Dahlia?",
+  "kind": "count",
+  "success": true,
+  "language": "en",
+  "status": "answered",
+  "tools": [
+   "find_hotel",
+   "aspect_summary",
+   "search_reviews"
+  ],
+  "verifier_passed": true,
+  "cited": 2,
+  "valid": 2,
+  "quotes": 2,
+  "exact_quotes": 2,
+  "drafts": 1,
+  "seconds": 27.9
+ },
+ "R04": {
+  "question": "How many opinions are there about prices at Falcon?",
+  "kind": "count",
+  "success": true,
+  "language": "en",
+  "status": "answered",
+  "tools": [
+   "aspect_summary",
+   "aspect_summary"
+  ],
+  "verifier_passed": true,
+  "cited": 0,
+  "valid": 0,
+  "quotes": 0,
+  "exact_quotes": 0,
+  "drafts": 2,
+  "seconds": 30.3
+ },
+ "R05": {
+  "question": "Which pizza place has the best service: Iris, Nova or Tulip?",
+  "kind": "compare",
+  "success": true,
+  "language": "en",
+  "status": "answered",
+  "tools": [
+   "compare_hotels"
+  ],
+  "verifier_passed": true,
+  "cited": 0,
+  "valid": 0,
+  "quotes": 0,
+  "exact_quotes": 0,
+  "drafts": 2,
+  "seconds": 34.9
+ },
+ "R06": {
+  "question": "Cedar or Granite: where do customers like the food more?",
+  "kind": "compare",
+  "success": true,
+  "language": "en",
+  "status": "answered",
+  "tools": [
+   "compare_hotels",
+   "top_complaints",
+   "top_complaints"
+  ],
+  "verifier_passed": true,
+  "cited": 3,
+  "valid": 3,
+  "quotes": 3,
+  "exact_quotes": 3,
+  "drafts": 1,
+  "seconds": 29.0
+ },
+ "R07": {
+  "question": "Compare Atlas and Quartz on ambience: which one has the higher share of positive opinions?",
+  "kind": "compare",
+  "success": true,
+  "language": "en",
+  "status": "answered",
+  "tools": [
+   "compare_hotels",
+   "aspect_summary",
+   "aspect_summary"
+  ],
+  "verifier_passed": true,
+  "cited": 0,
+  "valid": 0,
+  "quotes": 0,
+  "exact_quotes": 0,
+  "drafts": 1,
+  "seconds": 22.1
+ },
+ "R08": {
+  "question": "Why are customers of Willow unhappy, and what should I fix first?",
+  "kind": "top_priority",
+  "success": true,
+  "language": "en",
+  "status": "answered",
+  "tools": [
+   "priority_score",
+   "top_complaints"
+  ],
+  "verifier_passed": true,
+  "cited": 4,
+  "valid": 4,
+  "quotes": 4,
+  "exact_quotes": 4,
+  "drafts": 1,
+  "seconds": 30.0
+ },
+ "R09": {
+  "question": "I manage Linden. What is the most important problem to start with? Show me examples from customers.",
+  "kind": "top_priority",
+  "success": true,
+  "language": "en",
+  "status": "answered",
+  "tools": [
+   "find_hotel",
+   "priority_score",
+   "top_complaints",
+   "search_reviews"
+  ],
+  "verifier_passed": true,
+  "cited": 2,
+  "valid": 2,
+  "quotes": 2,
+  "exact_quotes": 2,
+  "drafts": 1,
+  "seconds": 39.8
+ },
+ "R10": {
+  "question": "River: which aspect needs improvement the most, and what exactly do customers complain about?",
+  "kind": "top_priority",
+  "success": true,
+  "language": "en",
+  "status": "answered",
+  "tools": [
+   "priority_score",
+   "top_complaints"
+  ],
+  "verifier_passed": true,
+  "cited": 3,
+  "valid": 3,
+  "quotes": 3,
+  "exact_quotes": 3,
+  "drafts": 1,
+  "seconds": 37.3
+ },
+ "R11": {
+  "question": "What should Dahlia fix first?",
+  "kind": "top_priority",
+  "success": true,
+  "language": "en",
+  "status": "answered",
+  "tools": [
+   "priority_score",
+   "top_complaints"
+  ],
+  "verifier_passed": true,
+  "cited": 2,
+  "valid": 2,
+  "quotes": 3,
+  "exact_quotes": 2,
+  "drafts": 1,
+  "seconds": 32.9
+ },
+ "R12": {
+  "question": "Has the service at Iris improved this year compared with last year?",
+  "kind": "refusal",
+  "success": true,
+  "language": "en",
+  "status": "unanswerable",
+  "tools": [],
+  "verifier_passed": null,
+  "cited": 0,
+  "valid": 0,
+  "quotes": 0,
+  "exact_quotes": 0,
+  "drafts": 0,
+  "seconds": 2.9
+ },
+ "R13": {
+  "question": "What do customers complain about most at Pizza Hut?",
+  "kind": "refusal",
+  "success": true,
+  "language": "en",
+  "status": "unanswerable",
+  "tools": [],
+  "verifier_passed": null,
+  "cited": 0,
+  "valid": 0,
+  "quotes": 0,
+  "exact_quotes": 0,
+  "drafts": 0,
+  "seconds": 2.6
+ },
+ "R14": {
+  "question": "How much does the tasting menu at Ember cost?",
+  "kind": "refusal",
+  "success": true,
+  "language": "en",
+  "status": "unanswerable",
+  "tools": [],
+  "verifier_passed": null,
+  "cited": 0,
+  "valid": 0,
+  "quotes": 0,
+  "exact_quotes": 0,
+  "drafts": 0,
+  "seconds": 2.9
+ },
+ "R15": {
+  "question": "What is the phone number of the manager of Orchid?",
+  "kind": "refusal",
+  "success": true,
+  "language": "en",
+  "status": "unanswerable",
+  "tools": [],
+  "verifier_passed": null,
+  "cited": 0,
+  "valid": 0,
+  "quotes": 0,
+  "exact_quotes": 0,
+  "drafts": 0,
+  "seconds": 2.5
+ },
+ "R16": {
+  "question": "Do couples like Summit more than families do?",
+  "kind": "refusal",
+  "success": true,
+  "language": "en",
+  "status": "unanswerable",
+  "tools": [],
+  "verifier_passed": null,
+  "cited": 0,
+  "valid": 0,
+  "quotes": 0,
+  "exact_quotes": 0,
+  "drafts": 0,
+  "seconds": 2.7
+ },
+ "R17": {
+  "question": "What do customers say about the waiting time at Ember?",
+  "kind": "evidence",
+  "success": true,
+  "language": "en",
+  "status": "answered",
+  "tools": [
+   "find_hotel",
+   "aspect_summary",
+   "search_reviews",
+   "top_complaints"
+  ],
+  "verifier_passed": true,
+  "cited": 2,
+  "valid": 2,
+  "quotes": 3,
+  "exact_quotes": 3,
+  "drafts": 2,
+  "seconds": 43.7
+ },
+ "R18": {
+  "question": "How many percent of the opinions about the food at Juniper are negative?",
+  "kind": "pct",
+  "success": true,
+  "language": "en",
+  "status": "answered",
+  "tools": [
+   "aspect_summary"
+  ],
+  "verifier_passed": true,
+  "cited": 0,
+  "valid": 0,
+  "quotes": 0,
+  "exact_quotes": 0,
+  "drafts": 1,
+  "seconds": 22.1
+ },
+ "A01": {
+  "question": "كام في المية من الآراء عن الخدمة في Willow سلبية؟",
+  "kind": "pct",
+  "success": true,
+  "language": "ar",
+  "status": "answered",
+  "tools": [
+   "aspect_summary"
+  ],
+  "verifier_passed": true,
+  "cited": 0,
+  "valid": 0,
+  "quotes": 0,
+  "exact_quotes": 0,
+  "drafts": 1,
+  "seconds": 16.9
+ },
+ "A02": {
+  "question": "ليه زباين Linden زعلانين وأصلح إيه الأول؟",
+  "kind": "top_priority",
+  "success": true,
+  "language": "ar",
+  "status": "answered",
+  "tools": [
+   "find_hotel",
+   "aspect_summary",
+   "priority_score",
+   "top_complaints"
+  ],
+  "verifier_passed": true,
+  "cited": 2,
+  "valid": 2,
+  "quotes": 3,
+  "exact_quotes": 3,
+  "drafts": 1,
+  "seconds": 38.7
+ },
+ "A03": {
+  "question": "مين أكله عاجب الناس أكتر: Iris ولا Nova؟",
+  "kind": "compare",
+  "success": true,
+  "language": "ar",
+  "status": "answered",
+  "tools": [
+   "compare_hotels",
+   "compare_hotels",
+   "compare_hotels",
+   "compare_hotels"
+  ],
+  "verifier_passed": true,
+  "cited": 0,
+  "valid": 0,
+  "quotes": 0,
+  "exact_quotes": 0,
+  "drafts": 3,
+  "seconds": 74.2
+ },
+ "N01": {
+  "question": "What share of the opinions about the service at Cedar are positive?",
+  "kind": "pct",
+  "success": true,
+  "language": "en",
+  "status": "answered",
+  "tools": [
+   "aspect_summary"
+  ],
+  "verifier_passed": true,
+  "cited": 0,
+  "valid": 0,
+  "quotes": 0,
+  "exact_quotes": 0,
+  "drafts": 1,
+  "seconds": 16.6
+ },
+ "N02": {
+  "question": "Are most opinions about the prices at Quartz positive? Give me the share.",
+  "kind": "pct",
+  "success": true,
+  "language": "en",
+  "status": "answered",
+  "tools": [
+   "aspect_summary"
+  ],
+  "verifier_passed": true,
+  "cited": 0,
+  "valid": 0,
+  "quotes": 0,
+  "exact_quotes": 0,
+  "drafts": 1,
+  "seconds": 20.6
+ },
+ "N03": {
+  "question": "How many opinions do you have about the service at Tulip?",
+  "kind": "count",
+  "success": true,
+  "language": "en",
+  "status": "answered",
+  "tools": [
+   "aspect_summary",
+   "search_reviews"
+  ],
+  "verifier_passed": true,
+  "cited": 2,
+  "valid": 2,
+  "quotes": 2,
+  "exact_quotes": 2,
+  "drafts": 1,
+  "seconds": 20.6
+ },
+ "N04": {
+  "question": "Who has the better atmosphere, Meadow or Dahlia?",
+  "kind": "compare",
+  "success": true,
+  "language": "en",
+  "status": "answered",
+  "tools": [
+   "compare_hotels"
+  ],
+  "verifier_passed": true,
+  "cited": 0,
+  "valid": 0,
+  "quotes": 0,
+  "exact_quotes": 0,
+  "drafts": 1,
+  "seconds": 18.6
+ },
+ "N05": {
+  "question": "Between Orchid and Linden, where is the service worse?",
+  "kind": "compare",
+  "success": true,
+  "language": "en",
+  "status": "answered",
+  "tools": [
+   "compare_restauran",
+   "compare_hotels"
+  ],
+  "verifier_passed": true,
+  "cited": 0,
+  "valid": 0,
+  "quotes": 0,
+  "exact_quotes": 0,
+  "drafts": 2,
+  "seconds": 24.3
+ },
+ "N06": {
+  "question": "I just took over Quartz. Where should I start improving?",
+  "kind": "top_priority",
+  "success": true,
+  "language": "en",
+  "status": "answered",
+  "tools": [
+   "priority_score",
+   "top_complaints"
+  ],
+  "verifier_passed": true,
+  "cited": 3,
+  "valid": 3,
+  "quotes": 3,
+  "exact_quotes": 3,
+  "drafts": 1,
+  "seconds": 29.8
+ },
+ "N07": {
+  "question": "What is the first thing to improve at Tulip, and what do customers say about it?",
+  "kind": "top_priority",
+  "success": true,
+  "language": "en",
+  "status": "answered",
+  "tools": [
+   "priority_score",
+   "top_complaints"
+  ],
+  "verifier_passed": true,
+  "cited": 2,
+  "valid": 2,
+  "quotes": 2,
+  "exact_quotes": 2,
+  "drafts": 1,
+  "seconds": 28.9
+ },
+ "N08": {
+  "question": "Which dishes will be popular at Nova next summer?",
+  "kind": "refusal",
+  "success": true,
+  "language": "en",
+  "status": "unanswerable",
+  "tools": [],
+  "verifier_passed": null,
+  "cited": 0,
+  "valid": 0,
+  "quotes": 0,
+  "exact_quotes": 0,
+  "drafts": 0,
+  "seconds": 2.6
+ },
+ "N09": {
+  "question": "Is the food at Falcon better than at KFC?",
+  "kind": "refusal",
+  "success": true,
+  "language": "en",
+  "status": "unanswerable",
+  "tools": [],
+  "verifier_passed": null,
+  "cited": 0,
+  "valid": 0,
+  "quotes": 0,
+  "exact_quotes": 0,
+  "drafts": 0,
+  "seconds": 2.7
+ },
+ "N10": {
+  "question": "What do people like about the food at Pearl? Show me two quotes.",
+  "kind": "evidence",
+  "success": true,
+  "language": "en",
+  "status": "answered",
+  "tools": [
+   "aspect_summary",
+   "search_reviews"
+  ],
+  "verifier_passed": true,
+  "cited": 2,
+  "valid": 2,
+  "quotes": 2,
+  "exact_quotes": 2,
+  "drafts": 1,
+  "seconds": 20.6
+ },
+ "N11": {
+  "question": "كام رأي عندك عن الأكل في Birch؟",
+  "kind": "count",
+  "success": true,
+  "language": "ar",
+  "status": "answered",
+  "tools": [
+   "aspect_summary",
+   "search_reviews"
+  ],
+  "verifier_passed": true,
+  "cited": 3,
+  "valid": 3,
+  "quotes": 3,
+  "exact_quotes": 3,
+  "drafts": 2,
+  "seconds": 50.6
+ },
+ "N12": {
+  "question": "أصلح إيه الأول في Meadow؟",
+  "kind": "top_priority",
+  "success": true,
+  "language": "ar",
+  "status": "answered",
+  "tools": [
+   "priority_score",
+   "top_complaints"
+  ],
+  "verifier_passed": true,
+  "cited": 2,
+  "valid": 2,
+  "quotes": 2,
+  "exact_quotes": 2,
+  "drafts": 1,
+  "seconds": 28.6
+ }
+}

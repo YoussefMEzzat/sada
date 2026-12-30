@@ -1,0 +1,28 @@
+{
+ "question": "Has the service at Iris improved this year compared with last year?",
+ "mode": "full",
+ "status": "unanswerable",
+ "answer": "**Summary:** Cannot answer: Our data contains no temporal information (e.g., dates or year-specific reviews) to compare service trends over time.",
+ "tool_calls": 0,
+ "tools_used": [],
+ "cited_ids": [],
+ "retrieved_ids": [],
+ "verification": null,
+ "trace": {
+  "question": "Has the service at Iris improved this year compared with last year?",
+  "mode": "full",
+  "total_seconds": 2.9,
+  "steps": [
+   {
+    "step": 1,
+    "role": "Planner",
+    "thought": "status=unanswerable: Our data contains no temporal information (e.g., dates or year-specific reviews) to compare service trends over time. | steps=[]",
+    "tool": null,
+    "args": null,
+    "result": null,
+    "seconds": 2.93
+   }
+  ]
+ },
+ "language": "en"
+}

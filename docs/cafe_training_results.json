@@ -1,0 +1,372 @@
+{
+ "models": {
+  "a": "cafe_A_hotel_x3_s43",
+  "b": "cafe_B_base_x3_s42"
+ },
+ "thresholds": {
+  "hotel models, tuned on café dev": 0.5,
+  "café models": 0.7
+ },
+ "café dev, Claude's labels": {
+  "sentences": 147,
+  "hotel models": {
+   "end_to_end_f1": 0.4328,
+   "aspect_f1": 0.4851,
+   "aspect_precision": 0.5508,
+   "aspect_recall": 0.4333,
+   "sentences_fully_right": "47/147",
+   "polarity_given_aspect": {
+    "score": 0.8189,
+    "accuracy": 0.8966,
+    "recall_pos_neg_neu": [
+     "88/98",
+     "38/43",
+     "4/4"
+    ]
+   },
+   "by_aspect": {
+    "HOTEL": "found 10/24, wrong 27",
+    "ROOMS": "found 0/0, wrong 1",
+    "FACILITIES": "found 5/16, wrong 17",
+    "SERVICE": "found 15/18, wrong 3",
+    "LOCATION": "found 5/6, wrong 3",
+    "FOOD_DRINKS": "found 20/75, wrong 1",
+    "CLEANLINESS": "found 1/2, wrong 1",
+    "PRICE": "found 9/9, wrong 0"
+   }
+  },
+  "hotel models, threshold tuned on café dev": {
+   "end_to_end_f1": 0.5276,
+   "aspect_f1": 0.6196,
+   "aspect_precision": 0.5739,
+   "aspect_recall": 0.6733,
+   "sentences_fully_right": "58/147",
+   "polarity_given_aspect": {
+    "score": 0.8189,
+    "accuracy": 0.8966,
+    "recall_pos_neg_neu": [
+     "88/98",
+     "38/43",
+     "4/4"
+    ]
+   },
+   "by_aspect": {
+    "HOTEL": "found 11/24, wrong 37",
+    "ROOMS": "found 0/0, wrong 2",
+    "ROOMS_AMENITIES": "found 0/0, wrong 3",
+    "FACILITIES": "found 5/16, wrong 21",
+    "SERVICE": "found 15/18, wrong 3",
+    "LOCATION": "found 5/6, wrong 3",
+    "FOOD_DRINKS": "found 55/75, wrong 4",
+    "CLEANLINESS": "found 1/2, wrong 1",
+    "PRICE": "found 9/9, wrong 1"
+   }
+  },
+  "café models": {
+   "end_to_end_f1": 0.7448,
+   "aspect_f1": 0.8207,
+   "aspect_precision": 0.85,
+   "aspect_recall": 0.7933,
+   "sentences_fully_right": "97/147",
+   "polarity_given_aspect": {
+    "score": 0.8804,
+    "accuracy": 0.9241,
+    "recall_pos_neg_neu": [
+     "90/98",
+     "40/43",
+     "4/4"
+    ]
+   },
+   "by_aspect": {
+    "HOTEL": "found 17/24, wrong 9",
+    "ROOMS": "found 0/0, wrong 1",
+    "FACILITIES": "found 9/16, wrong 0",
+    "SERVICE": "found 13/18, wrong 2",
+    "LOCATION": "found 5/6, wrong 1",
+    "FOOD_DRINKS": "found 66/75, wrong 7",
+    "CLEANLINESS": "found 1/2, wrong 1",
+    "PRICE": "found 8/9, wrong 0"
+   }
+  },
+  "café models, café Task B alone": {
+   "end_to_end_f1": 0.7517,
+   "aspect_f1": 0.8207,
+   "aspect_precision": 0.85,
+   "aspect_recall": 0.7933,
+   "sentences_fully_right": "98/147",
+   "polarity_given_aspect": {
+    "score": 0.8905,
+    "accuracy": 0.9379,
+    "recall_pos_neg_neu": [
+     "93/98",
+     "39/43",
+     "4/4"
+    ]
+   },
+   "by_aspect": {
+    "HOTEL": "found 17/24, wrong 9",
+    "ROOMS": "found 0/0, wrong 1",
+    "FACILITIES": "found 9/16, wrong 0",
+    "SERVICE": "found 13/18, wrong 2",
+    "LOCATION": "found 5/6, wrong 1",
+    "FOOD_DRINKS": "found 66/75, wrong 7",
+    "CLEANLINESS": "found 1/2, wrong 1",
+    "PRICE": "found 8/9, wrong 0"
+   }
+  },
+  "gain of the café models over": {
+   "hotel models": {
+    "end to end": {
+     "gain": 0.312,
+     "ci95": [
+      0.232,
+      0.3959
+     ]
+    },
+    "aspects": {
+     "gain": 0.3356,
+     "ci95": [
+      0.2527,
+      0.423
+     ]
+    }
+   },
+   "hotel models, threshold tuned on café dev": {
+    "end to end": {
+     "gain": 0.2172,
+     "ci95": [
+      0.1519,
+      0.2898
+     ]
+    },
+    "aspects": {
+     "gain": 0.2011,
+     "ci95": [
+      0.1381,
+      0.2736
+     ]
+    }
+   }
+  }
+ },
+ "unseen public reviews, labels of other people": {
+  "reviews": 1804,
+  "hotel models": {
+   "aspect_found": 0.5804,
+   "aspect_and_polarity_right": 0.4983,
+   "polarity_given_aspect": 0.8337,
+   "no_opinion_at_all": 0.2101,
+   "aspects_per_review": 0.9684,
+   "aspect_found_by_label": {
+    "الاسعار (n=225)": 0.9467,
+    "الجلسات (n=358)": 0.8408,
+    "الخدمة (n=443)": 0.6456,
+    "المأكولات (n=249)": 0.3815,
+    "المشروبات (n=529)": 0.2873
+   },
+   "polarity_by_label": {
+    "negative (n=496)": 0.9194,
+    "neutral (n=102)": 0.1176,
+    "positive (n=1206)": 0.859
+   },
+   "aspect_and_polarity_right_by_label": {
+    "negative (n=496)": 0.5867,
+    "neutral (n=102)": 0.049,
+    "positive (n=1206)": 0.5
+   }
+  },
+  "hotel models, threshold tuned on café dev": {
+   "aspect_found": 0.75,
+   "aspect_and_polarity_right": 0.6325,
+   "polarity_given_aspect": 0.8337,
+   "no_opinion_at_all": 0.0333,
+   "aspects_per_review": 1.3359,
+   "aspect_found_by_label": {
+    "الاسعار (n=225)": 0.96,
+    "الجلسات (n=358)": 0.933,
+    "الخدمة (n=443)": 0.6501,
+    "المأكولات (n=249)": 0.6426,
+    "المشروبات (n=529)": 0.6711
+   },
+   "polarity_by_label": {
+    "negative (n=496)": 0.9194,
+    "neutral (n=102)": 0.1176,
+    "positive (n=1206)": 0.859
+   },
+   "aspect_and_polarity_right_by_label": {
+    "negative (n=496)": 0.6633,
+    "neutral (n=102)": 0.0588,
+    "positive (n=1206)": 0.6683
+   }
+  },
+  "café models": {
+   "aspect_found": 0.8254,
+   "aspect_and_polarity_right": 0.7156,
+   "polarity_given_aspect": 0.8625,
+   "no_opinion_at_all": 0.0466,
+   "aspects_per_review": 1.1308,
+   "aspect_found_by_label": {
+    "الاسعار (n=225)": 0.9378,
+    "الجلسات (n=358)": 0.8855,
+    "الخدمة (n=443)": 0.6343,
+    "المأكولات (n=249)": 0.9076,
+    "المشروبات (n=529)": 0.8582
+   },
+   "polarity_by_label": {
+    "negative (n=496)": 0.8992,
+    "neutral (n=102)": 0.1373,
+    "positive (n=1206)": 0.9088
+   },
+   "aspect_and_polarity_right_by_label": {
+    "negative (n=496)": 0.6472,
+    "neutral (n=102)": 0.1078,
+    "positive (n=1206)": 0.7952
+   }
+  },
+  "café models, café Task B alone": {
+   "aspect_found": 0.8254,
+   "aspect_and_polarity_right": 0.7195,
+   "polarity_given_aspect": 0.867,
+   "no_opinion_at_all": 0.0466,
+   "aspects_per_review": 1.1308,
+   "aspect_found_by_label": {
+    "الاسعار (n=225)": 0.9378,
+    "الجلسات (n=358)": 0.8855,
+    "الخدمة (n=443)": 0.6343,
+    "المأكولات (n=249)": 0.9076,
+    "المشروبات (n=529)": 0.8582
+   },
+   "polarity_by_label": {
+    "negative (n=496)": 0.8629,
+    "neutral (n=102)": 0.1373,
+    "positive (n=1206)": 0.9303
+   },
+   "aspect_and_polarity_right_by_label": {
+    "negative (n=496)": 0.627,
+    "neutral (n=102)": 0.098,
+    "positive (n=1206)": 0.8101
+   }
+  },
+  "gain of the café models over": {
+   "hotel models": {
+    "found": {
+     "gain": 0.245,
+     "ci95": [
+      0.2223,
+      0.2644
+     ]
+    },
+    "right": {
+     "gain": 0.2173,
+     "ci95": [
+      0.1957,
+      0.2373
+     ]
+    },
+    "polarity": {
+     "gain": 0.0288,
+     "ci95": [
+      0.0183,
+      0.0394
+     ]
+    }
+   },
+   "hotel models, threshold tuned on café dev": {
+    "found": {
+     "gain": 0.0754,
+     "ci95": [
+      0.0571,
+      0.0915
+     ]
+    },
+    "right": {
+     "gain": 0.0831,
+     "ci95": [
+      0.0643,
+      0.0992
+     ]
+    },
+    "polarity": {
+     "gain": 0.0288,
+     "ci95": [
+      0.0183,
+      0.0394
+     ]
+    }
+   }
+  }
+ },
+ "hotel dev": {
+  "sentences": 691,
+  "hotel models": {
+   "end_to_end_f1": 0.7028,
+   "aspect_f1": 0.802,
+   "aspect_precision": 0.7962,
+   "aspect_recall": 0.808,
+   "sentences_fully_right": "285/691",
+   "polarity_given_aspect": {
+    "score": 0.7941,
+    "accuracy": 0.8946,
+    "recall_pos_neg_neu": [
+     "730/798",
+     "413/439",
+     "54/101"
+    ]
+   },
+   "by_aspect": {
+    "HOTEL": "found 195/260, wrong 70",
+    "ROOMS": "found 81/106, wrong 28",
+    "ROOMS_AMENITIES": "found 26/57, wrong 11",
+    "FACILITIES": "found 108/141, wrong 56",
+    "SERVICE": "found 234/254, wrong 35",
+    "LOCATION": "found 130/149, wrong 27",
+    "FOOD_DRINKS": "found 111/127, wrong 7",
+    "CLEANLINESS": "found 83/107, wrong 19",
+    "PRICE": "found 67/80, wrong 12"
+   }
+  },
+  "café models": {
+   "end_to_end_f1": 0.7023,
+   "aspect_f1": 0.7992,
+   "aspect_precision": 0.7708,
+   "aspect_recall": 0.8298,
+   "sentences_fully_right": "281/691",
+   "polarity_given_aspect": {
+    "score": 0.8063,
+    "accuracy": 0.8976,
+    "recall_pos_neg_neu": [
+     "732/798",
+     "406/439",
+     "63/101"
+    ]
+   },
+   "by_aspect": {
+    "HOTEL": "found 204/260, wrong 73",
+    "ROOMS": "found 83/106, wrong 32",
+    "ROOMS_AMENITIES": "found 34/57, wrong 31",
+    "FACILITIES": "found 105/141, wrong 59",
+    "SERVICE": "found 230/254, wrong 30",
+    "LOCATION": "found 128/149, wrong 32",
+    "FOOD_DRINKS": "found 118/127, wrong 13",
+    "CLEANLINESS": "found 91/107, wrong 32",
+    "PRICE": "found 70/80, wrong 14"
+   }
+  },
+  "change": {
+   "end to end": {
+    "gain": -0.0006,
+    "ci95": [
+     -0.0136,
+     0.0139
+    ]
+   },
+   "aspects": {
+    "gain": -0.0028,
+    "ci95": [
+     -0.0134,
+     0.0074
+    ]
+   }
+  }
+ }
+}

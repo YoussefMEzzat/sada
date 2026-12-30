@@ -1,0 +1,59 @@
+{
+ "source": "PT-EN Zomato dataset, version 1, 5 August 2024, https://doi.org/10.17632/448d7kts3k.1",
+ "authors": "Marcos Silva, Daniel De Olival, Alexandre Branco, Fábio Mendonça, Sheikh Shanawaz Mostafa, Fernando Morgado-Dias",
+ "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+ "changes": "20 restaurants selected; restaurant names replaced; names of people hidden; user columns and backslashes removed; spaces around punctuation marks tidied; aspects and sentiment added by our models",
+ "English reviews in the file": 23505,
+ "restaurants": 20,
+ "rows": {
+  "total": 1357,
+  "empty": 0,
+  "no_arabic": 0,
+  "duplicate": 1,
+  "over_limit": 0,
+  "analysed": 1356
+ },
+ "analysis": {
+  "sentences": 6533,
+  "placeholders_skipped": 3,
+  "opinions": 7590,
+  "hidden_opinions": 0,
+  "english_sentences": 6533
+ },
+ "dates": [
+  "2014-04-18",
+  "2022-08-07"
+ ],
+ "polarity": {
+  "negative": 1620,
+  "neutral": 203,
+  "positive": 5742,
+  "mixed": 25
+ },
+ "opinions by stars": {
+  "1 to 2.5": {
+   "reviews": 121,
+   "opinions": 734,
+   "positive opinions": 0.18,
+   "negative opinions": 0.785,
+   "mostly positive reviews": 0.066,
+   "mostly negative reviews": 0.876
+  },
+  "3 to 3.5": {
+   "reviews": 99,
+   "opinions": 616,
+   "positive opinions": 0.422,
+   "negative opinions": 0.502,
+   "mostly positive reviews": 0.374,
+   "mostly negative reviews": 0.485
+  },
+  "4 to 5": {
+   "reviews": 1135,
+   "opinions": 6240,
+   "positive opinions": 0.857,
+   "negative opinions": 0.118,
+   "mostly positive reviews": 0.943,
+   "mostly negative reviews": 0.033
+  }
+ }
+}

@@ -1,0 +1,380 @@
+{
+ "choice": {
+  "A": [
+   "roberta",
+   44
+  ],
+  "B": [
+   "roberta",
+   44
+  ],
+  "C": [
+   "deberta",
+   43
+  ]
+ },
+ "restaurants_2016": {
+  "reviews": 90,
+  "sentences": 676,
+  "opinions": 859,
+  "opinions_in_categories_never_trained": 0,
+  "A": {
+   "34": {
+    "precision": 0.7074,
+    "recall": 0.8445,
+    "f1": 0.7699,
+    "correct": 619,
+    "predicted": 875,
+    "gold": 733,
+    "ci95": [
+     0.7392,
+     0.7997
+    ]
+   },
+   "9": {
+    "precision": 0.7958,
+    "recall": 0.8624,
+    "f1": 0.8278,
+    "correct": 608,
+    "predicted": 764,
+    "gold": 705,
+    "ci95": [
+     0.7987,
+     0.8562
+    ]
+   },
+   "macro_f1_present_categories": 0.7053,
+   "per_aspect": {
+    "HOTEL": {
+     "precision": 0.765,
+     "recall": 0.734,
+     "f1": 0.749,
+     "support": 173,
+     "predicted": 166
+    },
+    "ROOMS": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0,
+     "predicted": 0
+    },
+    "ROOMS_AMENITIES": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0,
+     "predicted": 0
+    },
+    "FACILITIES": {
+     "precision": 0.63,
+     "recall": 0.895,
+     "f1": 0.739,
+     "support": 57,
+     "predicted": 81
+    },
+    "SERVICE": {
+     "precision": 0.815,
+     "recall": 0.91,
+     "f1": 0.86,
+     "support": 145,
+     "predicted": 162
+    },
+    "LOCATION": {
+     "precision": 0.8,
+     "recall": 0.615,
+     "f1": 0.696,
+     "support": 13,
+     "predicted": 10
+    },
+    "FOOD_DRINKS": {
+     "precision": 0.853,
+     "recall": 0.912,
+     "f1": 0.881,
+     "support": 273,
+     "predicted": 292
+    },
+    "CLEANLINESS": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0,
+     "predicted": 0
+    },
+    "PRICE": {
+     "precision": 0.774,
+     "recall": 0.932,
+     "f1": 0.845,
+     "support": 44,
+     "predicted": 53
+    }
+   }
+  },
+  "B": {
+   "accuracy": 0.8859,
+   "accuracy_ci95": [
+    0.8612,
+    0.9084
+   ],
+   "macro_f1": 0.7552,
+   "macro_f1_ci95": [
+    0.6934,
+    0.8001
+   ],
+   "per_class_f1": {
+    "positive": 0.9353,
+    "negative": 0.8168,
+    "neutral": 0.5135
+   },
+   "support": {
+    "positive": 611,
+    "negative": 204,
+    "neutral": 44
+   },
+   "confusion": [
+    [
+     557,
+     45,
+     9
+    ],
+    [
+     17,
+     185,
+     2
+    ],
+    [
+     6,
+     19,
+     19
+    ]
+   ]
+  },
+  "C": {
+   "exact": {
+    "precision": 0.8815,
+    "recall": 0.8624,
+    "f1": 0.8719,
+    "correct": 558,
+    "predicted": 633,
+    "gold": 647,
+    "ci95": [
+     0.8319,
+     0.9138
+    ]
+   },
+   "partial": {
+    "precision": 0.9273,
+    "recall": 0.9057,
+    "f1": 0.9164
+   }
+  },
+  "end_to_end": {
+   "34": {
+    "precision": 0.6286,
+    "recall": 0.7422,
+    "f1": 0.6807,
+    "correct": 550,
+    "predicted": 875,
+    "gold": 741,
+    "ci95": [
+     0.6468,
+     0.7153
+    ]
+   },
+   "9": {
+    "precision": 0.6911,
+    "recall": 0.7489,
+    "f1": 0.7189,
+    "correct": 528,
+    "predicted": 764,
+    "gold": 705,
+    "ci95": [
+     0.6844,
+     0.755
+    ]
+   }
+  }
+ },
+ "hotels_2015": {
+  "reviews": 30,
+  "sentences": 266,
+  "opinions": 339,
+  "opinions_in_categories_never_trained": 123,
+  "A": {
+   "34": {
+    "precision": 0.4486,
+    "recall": 0.4861,
+    "f1": 0.4666,
+    "correct": 157,
+    "predicted": 350,
+    "gold": 323,
+    "ci95": [
+     0.4127,
+     0.5234
+    ]
+   },
+   "9": {
+    "precision": 0.518,
+    "recall": 0.5845,
+    "f1": 0.5492,
+    "correct": 173,
+    "predicted": 334,
+    "gold": 296,
+    "ci95": [
+     0.4932,
+     0.5988
+    ]
+   },
+   "macro_f1_present_categories": 0.19,
+   "per_aspect": {
+    "HOTEL": {
+     "precision": 0.684,
+     "recall": 0.701,
+     "f1": 0.692,
+     "support": 77,
+     "predicted": 79
+    },
+    "ROOMS": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 40,
+     "predicted": 0
+    },
+    "ROOMS_AMENITIES": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 2,
+     "predicted": 0
+    },
+    "FACILITIES": {
+     "precision": 0.163,
+     "recall": 0.484,
+     "f1": 0.244,
+     "support": 31,
+     "predicted": 92
+    },
+    "SERVICE": {
+     "precision": 0.567,
+     "recall": 0.981,
+     "f1": 0.718,
+     "support": 52,
+     "predicted": 90
+    },
+    "LOCATION": {
+     "precision": 0.812,
+     "recall": 0.542,
+     "f1": 0.65,
+     "support": 24,
+     "predicted": 16
+    },
+    "FOOD_DRINKS": {
+     "precision": 0.654,
+     "recall": 0.944,
+     "f1": 0.773,
+     "support": 18,
+     "predicted": 26
+    },
+    "CLEANLINESS": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 22,
+     "predicted": 0
+    },
+    "PRICE": {
+     "precision": 0.742,
+     "recall": 0.767,
+     "f1": 0.754,
+     "support": 30,
+     "predicted": 31
+    }
+   }
+  },
+  "B": {
+   "accuracy": 0.8466,
+   "accuracy_ci95": [
+    0.7893,
+    0.9
+   ],
+   "macro_f1": 0.6622,
+   "macro_f1_ci95": [
+    0.5859,
+    0.7378
+   ],
+   "per_class_f1": {
+    "positive": 0.9099,
+    "negative": 0.791,
+    "neutral": 0.2857
+   },
+   "support": {
+    "positive": 243,
+    "negative": 84,
+    "neutral": 12
+   },
+   "confusion": [
+    [
+     212,
+     18,
+     13
+    ],
+    [
+     9,
+     70,
+     5
+    ],
+    [
+     2,
+     5,
+     5
+    ]
+   ]
+  },
+  "C": {
+   "exact": {
+    "precision": 0.7402,
+    "recall": 0.7939,
+    "f1": 0.7661,
+    "correct": 208,
+    "predicted": 281,
+    "gold": 262,
+    "ci95": [
+     0.7222,
+     0.8212
+    ]
+   },
+   "partial": {
+    "precision": 0.7829,
+    "recall": 0.8397,
+    "f1": 0.8103
+   }
+  },
+  "end_to_end": {
+   "34": {
+    "precision": 0.4029,
+    "recall": 0.4299,
+    "f1": 0.4159,
+    "correct": 141,
+    "predicted": 350,
+    "gold": 328,
+    "ci95": [
+     0.3589,
+     0.4696
+    ]
+   },
+   "9": {
+    "precision": 0.4461,
+    "recall": 0.5034,
+    "f1": 0.473,
+    "correct": 149,
+    "predicted": 334,
+    "gold": 296,
+    "ci95": [
+     0.412,
+     0.5268
+    ]
+   }
+  }
+ }
+}
